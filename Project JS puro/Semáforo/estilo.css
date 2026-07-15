@@ -1,0 +1,12 @@
+
+
+body {
+    display: block;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}

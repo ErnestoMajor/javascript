@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variaveis</title>
+</head>
+<body>
+    <h3>Digite o seu nome:</h3>
+    <input type="text" name="txtnom" id="txtnom"> <br>
+    <br>
+    <h3>Digite a sua idade:</h3>
+    <input type="number" name="idade" id="idade"> <br>
+    <br>
+    <input type="button" value="Inserir dados" onclick="inserirdados()">
+
+    <div id="res">
+
+    </div>
+
+    <script>
+
+        let nomeInput = document.getElementById("txtnom")
+        let age = document.getElementById("idade")
+        let res = document.getElementById("res")
+
+        function inserirdados() {
+            let nome = nomeInput.value
+            let idad = age.value
+
+            if(nome === "" || idad === "") {
+                window.alert(`Por favor, preenche todos os campos.`) 
+            } else {
+                res.innerHTML = `<h4>Meu nome é ${nome} e tenho ${idad} anos!.</h4>`
+            }
+            
+            
+        }
+
+       
+    </script>
+
+</body>
+</html>

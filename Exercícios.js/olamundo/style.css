@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgb(68, 68, 68);   
+}
+
+div {
+    background-color: blue;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px black;
+    height: 200px;
+    width: 250px;
+    margin: auto;
+    flex: auto;
+    cursor: pointer;
+    
+}
+
+h1 {
+    color: rgb(71, 172, 255);
+    padding-left: 48px;
+    padding-top: 80px;
+    cursor: pointer;
+}
